@@ -922,7 +922,7 @@ if(s2)lazy(s2,init2);
 /* hero: cards fixos (sem movimento por mouse/dedo) */
 /* ---------- botão de som ---------- */
 /* sem paralaxe: dispositivos e cards ficam parados na rolagem/toque */
-document.addEventListener('visibilitychange',function(){if(!ac)return;if(document.hidden)ac.suspend();else if(on)ac.resume()});
+document.addEventListener('pointerdown',function(){if(!ac)boot();on=true;if(ac&&ac.state==='suspended')ac.resume()},{once:true});document.addEventListener('keydown',function(){if(!ac)boot();on=true;if(ac&&ac.state==='suspended')ac.resume()},{once:true});document.addEventListener('visibilitychange',function(){if(!ac)return;if(document.hidden)ac.suspend();else if(on)ac.resume()});
 if(!RM)setInterval(pump,25);
 })();
 </script>
