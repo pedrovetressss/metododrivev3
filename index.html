@@ -702,6 +702,30 @@ html,body{overflow-x:clip}
  #sc1 .vc,#sc1 .vf{position:absolute!important}
 }
 </style>
+<style id="v18-macbook-restored-bars">
+/* Barras transparentes dos cards devem sempre mostrar o preenchimento */
+.fc i{display:block!important;height:6px!important;background:#ffffff22!important;overflow:hidden!important}
+.fc i s{display:block!important;height:100%!important;background:linear-gradient(90deg,#8b3df0,#dfff3f)!important;border-radius:3px!important}
+@media(max-width:900px){
+ /* Notebook: uma tela por vez, exatamente como a animacao foi feita */
+ #sc1 .mx{overflow:hidden!important}
+ #sc1 .dsk{overflow:hidden!important}
+ #sc1 .win{overflow:hidden!important}
+ #sc1 .wb{display:block!important;position:relative!important;width:100%!important;height:100%!important}
+ #sc1 .vc,#sc1 .vf{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;display:flex!important;pointer-events:none!important;transition:opacity .4s,transform .5s!important}
+ #sc1 .vc{opacity:1!important;transform:none!important}
+ #sc1 .vf{opacity:0!important;transform:translateX(3cqw)!important}
+ #sc1 .win.v2 .vc{opacity:0!important;transform:translateX(-3cqw)!important}
+ #sc1 .win.v2 .vf{opacity:1!important;transform:none!important}
+ #sc1 .vc .sb{width:31%!important}
+ #sc1 .vc .ch{flex:1!important;min-width:0!important}
+ #sc1 .vf .kc{flex:1!important;min-width:0!important}
+ #sc1 .cb2{overflow:hidden!important}
+ #sc1 .b2{font-size:.66rem!important;line-height:1.1!important}
+ #sc1 .b2.on{max-height:9cqw!important;padding-block:.7cqw!important}
+ #sc1 .chh,#sc1 .b2 em,#sc1 .dock,#sc1 .cur,#sc1 .ntf{display:none!important}
+}
+</style>
 </head>
 <body>
 
