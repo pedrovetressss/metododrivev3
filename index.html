@@ -726,6 +726,26 @@ html,body{overflow-x:clip}
  #sc1 .chh,#sc1 .b2 em,#sc1 .dock,#sc1 .cur,#sc1 .ntf{display:none!important}
 }
 </style>
+<style id="v19-calm-cards-hero-gradient">
+/* Luz dos cards: pulsacao lenta, sem flash rapido */
+.fc{animation-duration:10s!important}
+.fc.p{animation-duration:10s!important}
+.spk u{animation-duration:2.2s!important}
+.spk u:nth-child(2){animation-duration:2.4s!important}.spk u:nth-child(3){animation-duration:2.6s!important}.spk u:nth-child(4){animation-duration:2.8s!important}.spk u:nth-child(5){animation-duration:3s!important}
+@keyframes fc-light-calm{0%,100%{filter:brightness(1)}50%{filter:brightness(1.08)}}
+.fc.p{animation-name:fc-light-calm!important;animation-iteration-count:infinite!important;animation-timing-function:ease-in-out!important}
+/* Hero com degradê e textura violeta, semelhante aos cards */
+.hero{background:
+ radial-gradient(55% 70% at 76% 24%,rgba(201,168,255,.34),transparent 58%),
+ radial-gradient(42% 55% at 18% 82%,rgba(138,92,240,.22),transparent 62%),
+ linear-gradient(135deg,#500397 0%,#6812b5 55%,#3a0675 100%)!important}
+.hero::before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,transparent 0 48%,rgba(255,255,255,.025) 48% 49%,transparent 49% 100%);opacity:.9}
+@media(max-width:900px){
+ .hero{background:radial-gradient(70% 48% at 80% 18%,rgba(201,168,255,.28),transparent 62%),linear-gradient(155deg,#6812b5 0%,#500397 58%,#39066f 100%)!important}
+ .fc{animation-duration:12s!important}
+ .spk u{animation-duration:2.8s!important}
+}
+</style>
 </head>
 <body>
 
