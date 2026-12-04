@@ -623,12 +623,10 @@ html,body{overflow-x:clip}
  <form class="diag" id="diag" aria-labelledby="dt">
   <h3 id="dt">Diagnóstico gratuito</h3>
   <p>Responda em 1 minuto. Nossa equipe analisa seu cenário e retorna pelo WhatsApp.</p>
-  <div class="dois"><label>Nome<input name="nome" required autocomplete="name"></label><label>WhatsApp<input name="zap" type="tel" required autocomplete="tel" placeholder="(00) 00000-0000"></label></div>
-  <label>E-mail<input name="email" type="email" required autocomplete="email"></label>
-  <div class="dois"><label>Empresa<input name="empresa" required></label><label>Instagram<input name="insta" placeholder="@perfil"></label></div>
-  <label>Faturamento mensal<select name="fat" required><option value="">Selecione</option><option>Até R$ 30 mil</option><option>R$ 30 mil a R$ 100 mil</option><option>R$ 100 mil a R$ 500 mil</option><option>Acima de R$ 500 mil</option></select></label>
-  <div class="dois"><label>Time comercial<select name="time" required><option value="">Selecione</option><option>Ainda não tenho</option><option>1 a 3 pessoas</option><option>4 a 10 pessoas</option><option>Mais de 10 pessoas</option></select></label>
-  <label>Maior desafio<select name="gar" required><option value="">Selecione</option><option>Gerar leads</option><option>Converter leads em vendas</option><option>Organizar o processo comercial</option><option>Escalar a operação</option></select></label></div>
+  <div class="dois"><label><input name="nome" required autocomplete="name" placeholder="Nome" aria-label="Nome"></label><label><input name="zap" type="tel" required autocomplete="tel" placeholder="Seu melhor número" aria-label="Seu melhor número"></label></div>
+  <label><input name="email" type="email" required autocomplete="email" placeholder="Seu melhor e-mail" aria-label="Seu melhor e-mail"></label>
+  <label><input name="empresa" required placeholder="Nome da empresa" aria-label="Nome da empresa"></label>
+  <label><select name="fat" required aria-label="Faturamento mensal"><option value="">Faturamento mensal</option><option>Até R$ 30 mil</option><option>R$ 30 mil a R$ 100 mil</option><option>R$ 100 mil a R$ 500 mil</option><option>Acima de R$ 500 mil</option></select></label>
   <button class="btn" type="submit">Quero meu diagnóstico</button>
   <small>Ao enviar, você abre uma conversa no WhatsApp com a 2P.</small>
  </form>
@@ -716,7 +714,7 @@ tel.setAttribute('inputmode','tel');
 tel.addEventListener('input',function(){var d=tel.value.replace(/\D/g,'').slice(0,11),r=d;if(d.length>2)r='('+d.slice(0,2)+') '+d.slice(2);if(d.length>7)r='('+d.slice(0,2)+') '+d.slice(2,d.length>10?7:6)+'-'+d.slice(d.length>10?7:6);tel.value=r;tel.setCustomValidity(d.length<10?'Digite DDD + número':'')});
 fm.addEventListener('submit',function(ev){ev.preventDefault();
 var f=new FormData(ev.target),g=function(k){return(f.get(k)||'-').toString().trim()};
-var m=['Olá! Quero meu diagnóstico gratuito.','Nome: '+g('nome'),'WhatsApp: '+g('zap'),'E-mail: '+g('email'),'Empresa: '+g('empresa'),'Instagram: '+g('insta'),'Faturamento: '+g('fat'),'Time comercial: '+g('time'),'Desafio: '+g('gar')].join('\n');
+var m=['Olá! Quero meu diagnóstico gratuito.','Nome: '+g('nome'),'WhatsApp: '+g('zap'),'E-mail: '+g('email'),'Empresa: '+g('empresa'),'Faturamento: '+g('fat')].join('\n');
 track('form_submit');window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(m),'_blank','noopener')});
 </script>
 <script>
